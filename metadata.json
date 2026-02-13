@@ -1,0 +1,5 @@
+{
+  "name": "Senior Weather Dressing Assistant (银发换装助手)",
+  "description": "An AI-powered weather assistant designed for older adults, providing personalized thermal risk evaluation and dressing guidance based on local environment data.",
+  "requestFramePermissions": []
+}
